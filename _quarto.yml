@@ -3,12 +3,12 @@ project:
 
 website:
   title: "Burn Carbs, Plant Trees!"
-  page-footer: "Copyright 2025, Stefan Schreiber" 
+  page-footer: "Copyright 2026, Stefan Schreiber" 
   navbar:
     right:
       - href: index.qmd
         text: Home
-      - projects.qmd
+#      - projects.qmd
       - posts.qmd
 #    logo: images/logo2.png
   favicon: images/favicon6.png
