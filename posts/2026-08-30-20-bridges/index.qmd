@@ -1,0 +1,80 @@
+---
+title: "20 Bridges - Around Manhattan with Derek"
+description: "'It looks like a solitary sport, but it takes a team.' - Diana Nyad"
+
+author:
+  - name: Stefan Schreiber
+date: 08-30-2026
+categories: [carbs4trees, swimming, manhattan, 20-bridges] # self-defined categories
+#citation: 
+#url: https://carbs4trees.ca/posts/2024-12-14-chasing-the-channel/ 
+image: lets_go.jpeg
+draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
+---
+
+## Success! My first official marathon swim: 20 Bridges Swim Around Manhattan
+
+Not completing the [English Channel crossing in 2025](https://www.carbs4trees.com/posts/2025-07-15-english-channel-attempt/) left a scar. I tried not to let it get too close to me, and pretty soon I booked another crossing with Masterpiece for mid-July 2027. Still, the rest of 2025 was pretty depressing after all that training and then not making it. I tried to plan ahead anyway and also booked the Catalina Channel for September 2026 with skipper David Harvey and his boat Pacific Moon. Then, late in 2025, my friend Derek and I had the idea to swim around Manhattan together in July 2026. His English Channel attempt hadn't gone as planned either. The [20 Bridges Swim](https://www.nyopenwater.org/20-bridges-swim/) was supposed to be our redemption swim, side by side as a tandem, and that's what this post is about.
+
+On July 10 I flew to Washington, where Derek picked me up at Dulles airport. I stayed with him in Alexandria, Virginia, and we had a great time cycling into Washington, DC. Derek showed me the Lincoln Memorial, the Washington Monument and the Capitol. We also stopped at the Korean War Veterans Memorial with its 19 statues of soldiers on patrol, and at the Vietnam Veterans Memorial, the long black granite wall with the names of the fallen. On the Virginia side of the river we saw Arlington National Cemetery with the Tomb of the Unknown Soldier, and the Marine Corps War Memorial, the famous Iwo Jima statue.
+
+Then, on July 13, we finally took the Amtrak train from Alexandria up to New York City, where we stayed at the Off Soho Suites on the Lower East Side. That gave us a day to get ready before the swim on July 15.
+
+The [20 Bridges Swim](https://www.nyopenwater.org/20-bridges-swim/) is a 28.5-mile (45.9 km) loop around Manhattan. You swim counterclockwise, up the East River, through the Harlem River and then down the Hudson, and you pass under 20 bridges on the way (see below). The first is the Brooklyn Bridge and the last is the George Washington Bridge, the only one on the Hudson. Together with the English Channel and the Catalina Channel, the swim makes up the [Triple Crown of Open Water Swimming](https://en.wikipedia.org/wiki/Triple_Crown_of_Open_Water_Swimming).
+
+|  # | Bridge                    | River        |
+|---:|:--------------------------|:-------------|
+|  1 | Brooklyn Bridge           | East River   |
+|  2 | Manhattan Bridge          | East River   |
+|  3 | Williamsburg Bridge       | East River   |
+|  4 | Ed Koch Queensboro Bridge | East River   |
+|  5 | Wards Island Bridge       | Harlem River |
+|  6 | RFK Triborough Bridge     | Harlem River |
+|  7 | Willis Avenue Bridge      | Harlem River |
+|  8 | Third Avenue Bridge       | Harlem River |
+|  9 | Park Avenue Bridge        | Harlem River |
+| 10 | Madison Avenue Bridge     | Harlem River |
+| 11 | 145th Street Bridge       | Harlem River |
+| 12 | Macombs Dam Bridge        | Harlem River |
+| 13 | High Bridge               | Harlem River |
+| 14 | Alexander Hamilton Bridge | Harlem River |
+| 15 | Washington Bridge         | Harlem River |
+| 16 | University Heights Bridge | Harlem River |
+| 17 | Broadway Bridge           | Harlem River |
+| 18 | Henry Hudson Bridge       | Harlem River |
+| 19 | Spuyten Duyvil Bridge     | Harlem River |
+| 20 | George Washington Bridge  | Hudson River |
+
+: The 20 bridges in the order you swim under them, starting from Pier A in Battery Park. Source: [New York Open Water](https://www.nyopenwater.org/20-bridges-swim/) {.striped .sm tbl-colwidths="[10,55,35]"}
+
+People have been swimming around Manhattan for more than 100 years. The first recorded swim was in September 1915, when 18-year-old Robert Dowling made it around in 13 hours and 45 minutes. It was his second try. A month earlier he had misjudged the tides and had to give up after about eight and a half hours. Only a year later a teenage girl, Ida Elionsky, was more than two hours faster. In 1975 Diana Nyad, who later became famous for swimming from Cuba to Florida, set a new record of 7 hours and 57 minutes. In 1982 Drury Gallagher and Tom Hetzel turned the swim into a yearly race, the Manhattan Island Marathon Swim. Since 2016 it has been run by New York Open Water, under the name 20 Bridges.
+
+Enough context, now let's talk about our swim! Derek and I started in the morning, and the first half was really fun. We naturally matched each other's pace, so we never had to think much about staying together. The East River was the best part, super fun and fast. Swimming backstroke under the famous Brooklyn Bridge and looking up at it from the water was so awesome!
+
+![Swimming backstroke under the Brooklyn Bridge. Photo: Nathaniel Johnston](brooklyn_bridge_backstroke.jpg){fig-align="left" width="60%" fig-alt="Swimmer on his back in the East River with the Brooklyn Bridge overhead"}
+
+We were also in very good hands, because we had two amazing kayakers next to us. Elizabeth "Liz" Fry is a legend in marathon swimming herself. She was inducted into the International Marathon Swimming Hall of Fame in 2014, has swum the English Channel six times, including a double crossing, and has completed the Triple Crown of Open Water Swimming. Nathaniel has probably guided dozens, if not hundreds, of swimmers around Manhattan. With the two of them beside us, all Derek and I had to do was swim.
+
+We also had an escort boat with us the whole way. Rick Pullen was our boat pilot, and Jim Mannoia was our observer, the person who makes sure that everything goes by the rules and keeps the official record of the swim. Jim knew exactly what we were going through, because he had swum around Manhattan himself only a month earlier. Derek's friend Dan Goldfarb was on board too. He mixed our feeds and took lots of photos. A swim like this really is a team effort, and we couldn't have done it without them.
+
+The Harlem River was very different. It was much calmer, and long stretches of it are very industrial. In the first part we were swimming slightly against the current. That is part of the plan. You have to get through Hell Gate, where the East River and the Harlem River meet, around the time the tide turns, so at first you can still have a bit of the old tide against you. Liz and Nathaniel kept us very close to shore, where the current is weaker and you can take advantage of the eddies. After a while the tide turned and the current was with us again.
+
+In the second half of the Harlem River my right shoulder started to hurt. Close to the Henry Hudson Bridge we passed a giant blue and white "C" painted on the rocks. It stands for Columbia University, whose rowers first painted it there in 1952. By then we were almost at the Hudson, and before we swam under the Spuyten Duyvil Bridge I let Derek and Nathaniel know that I might have to adjust my stroke from here on. I wanted them to be aware in case they noticed some unnatural arm movement.
+
+![Passing C Rock, the giant Columbia University "C", close to the Henry Hudson Bridge. Photo: Dan Goldfarb](columbia_c_rock.jpg){fig-align="left" width="60%" fig-alt="Large blue and white letter C painted on a rock face beside the Harlem River"}
+
+Then came the Hudson. The current was still with us, but we had a very strong wind from New Jersey, partly from the side and partly straight into our faces. My shoulder got worse and swimming became really difficult. Then we swam under the George Washington Bridge, the last of the 20 bridges.
+
+![The George Washington Bridge, number 20 of 20. Photo: Nathaniel Johnston](george_washington_bridge.jpg){fig-align="left" width="60%" fig-alt="Two swimmers and a kayaker on the Hudson River with the George Washington Bridge behind them"}
+
+But we still had a long way to go down the Hudson. For a while I even swam with just one arm. What kept me going was knowing that the current was still in our favour. I knew I would make it, no matter how much my shoulder hurt. Derek and I stayed together, but in those conditions it was hard to look after each other. On top of that, a thunderstorm was chasing us, so slowing down wasn't an option. We had to finish. And in the end we did make it, together, in 8 hours, 24 minutes and 34 seconds.
+
+![It takes a team! Two medals and one amazing crew.](20_bridges_crew.jpeg){fig-align="left" width="60%" fig-alt="Group photo after the swim, with two swimmers and their 20 Bridges medals"}
+
+After the swim we were ready for some proper food, and we went to [Katz's Delicatessen](https://katzsdelicatessen.com/) on the Lower East Side. It goes back to 1888, when the Iceland brothers opened a small deli in what was then a neighbourhood full of new immigrants. Willy Katz joined in 1903, and a few years later the place took his family's name. During World War II it became known for the slogan "Send a salami to your boy in the Army", and today people line up for the pastrami on rye. I also went out to Brooklyn to visit [Krispy Pizza](https://www.krispypizza.com/), an Italian family pizzeria that has been around since the late 1960s and is now in its third generation. 
+
+On July 17 we took the train back to Alexandria, and on July 20 I flew home. The shoulder turned out to be a muscle strain, and it was back to normal within a week. More importantly, a year after being pulled out of the English Channel, I had finished a big swim again, and so had Derek. I couldn't have asked for a better person to do it with. Next up is the Catalina Channel in September!
+
+Stefan
+
+For more frequent updates follow me on [Strava](https://www.strava.com/athletes/2224756) and [Instagram](https://www.instagram.com/carbs4trees/).
